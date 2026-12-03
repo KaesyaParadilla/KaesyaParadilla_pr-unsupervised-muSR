@@ -1,4 +1,4 @@
-# Kesimpulan — PCA & Isomap/Clustering pada data µSR λ-(BETS)₂GaCl₄
+# Kesimpulan: PCA & Isomap/Clustering pada data µSR λ-(BETS)₂GaCl₄
 
 **Data.** Spektrum asimetri muon A(t) (transverse field 150 G) pada 21 suhu (0.265–10 K). Satu suhu = satu sampel, satu titik waktu = satu fitur (165 fitur, t = 0.11–8 µs).
 
