@@ -1,9 +1,9 @@
 # Kesimpulan: PCA & Isomap/Clustering pada data µSR λ-(BETS)₂GaCl₄
 
-**Data.** Spektrum asimetri muon A(t) (transverse field 150 G) pada 21 suhu (0.265–10 K). Satu suhu = satu sampel, satu titik waktu = satu fitur (165 fitur, t = 0.11-8 µs).
+**Data.** Spektrum asimetri muon A(t) (transverse field 150 G) pada 21 suhu (0.265-10 K). Satu suhu = satu sampel, satu titik waktu = satu fitur (165 fitur, t = 0.11-8 µs).
 
 **1. PCA.**
-- Pada A(t) mentah, PC1 hanya menjelaskan **27%** variansi (PC1–3 = 45%). Sebabnya spektrum didominasi osilasi cepat pada frekuensi Larmor (~2 MHz) dan perbedaan fase antar-run, sehingga pola suhu tertutup.
+- Pada A(t) mentah, PC1 hanya menjelaskan **27%** variansi (PC1-3 = 45%). Sebabnya spektrum didominasi osilasi cepat pada frekuensi Larmor (~2 MHz) dan perbedaan fase antar-run, sehingga pola suhu tertutup.
 - Setelah spektrum didemodulasi dan hanya diambil envelope |A(t)| (menyisakan peluruhan/depolarisasi), **PC1 menjelaskan 73%** variansi (PC1-3 = 83%).
 - Skor PC1 naik/turun monoton terhadap suhu (korelasi dengan T = 0.91) dan berkorelasi **-0.98** dengan σ hasil fitting fisika (file `fit1.dat`). Jadi PCA, tanpa tahu model fisikanya, menemukan sendiri besaran yang sama dengan hasil fit: laju depolarisasi σ(T), yang membesar di fase superkonduktor (T rendah) akibat distribusi medan vortex.
 - Loading PC1 menunjukkan perbedaan terbesar antar-suhu ada pada amplitudo envelope di waktu menengah-akhir.
